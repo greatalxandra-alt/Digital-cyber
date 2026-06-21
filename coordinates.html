@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>UPLINK_COORDINATES // MISSION_CONTROL</title>
+    
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="protocol.js" defer></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <link href="coordinates.css" rel="stylesheet" />
+    <link href="protocol.css" rel="stylesheet" />
+</head>
+
+<body class="text-on-surface">
+    <div class="scanline-overlay"></div>
+    
+    <nav class="fixed top-0 left-0 w-full z-40 bg-[#0e0e0e]/80 backdrop-blur-md border-b border-dashed border-[#3b4b37] flex justify-between items-center px-6 py-4">
+        <div class="text-lg font-bold text-[#00e639] tracking-widest font-headline">NEURAL_LINK//UPLINK_ESTABLISHED</div>
+        
+        <div class="hidden md:flex items-center space-x-8">
+            <a class="nav-link" href="index.html">MAIN_CORE</a>
+            <a class="nav-link-active" href="coordinates.html">SECTOR_LOC</a>
+            <a class="nav-link" href="timeline.html">SEQUENCE_LOG</a>
+        </div>
+
+        <div class="flex items-center space-x-6">
+            <span class="version-label text-[10px]">OS_VER.2.0.26</span>
+            <button class="btn-primary">
+                [ AUTHENTICATE_RSVP ]
+            </button>
+        </div>
+    </nav>
+    
+    <aside class="fixed left-0 top-16 w-64 h-[calc(100vh-4rem)] bg-[#0e0e0e] border-r border-dashed border-[#3b4b37] flex flex-col z-30 hidden md:flex">
+        <div class="p-6 border-b border-dashed border-[#3b4b37]">
+            <div class="flex items-center gap-3 mb-2">
+                <div class="w-8 h-8 bg-surface-container-highest border border-outline-variant flex items-center justify-center">
+                    <span class="material-symbols-outlined text-xs text-[#00e639]">biotech</span>
+                </div>
+                <div>
+                    <div class="text-lg font-bold text-[#00e639] font-['Space_Grotesk'] uppercase leading-none">INVITEE_ID</div>
+                    <div class="font-['Space_Grotesk'] text-[0.6rem] uppercase text-[#3b4b37]">CLEARANCE: BIOMETRIC_GUEST</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="flex-1 py-4">
+            <div class="bg-[#1f1f1f] text-[#00fbfb] border-l-4 border-[#00fbfb] p-3 mx-2 mb-2 flex items-center gap-3 font-['Space_Grotesk'] text-[0.7rem] uppercase cursor-pointer">
+                <span class="material-symbols-outlined">radar</span>
+                <span>RADAR_SCAN</span>
+            </div>
+            <div class="text-[#3b4b37] p-3 mx-2 mb-2 flex items-center gap-3 font-['Space_Grotesk'] text-[0.7rem] uppercase hover:bg-[#131313] hover:text-[#00e639] transition-all cursor-pointer">
+                <span class="material-symbols-outlined">meeting_room</span>
+                <span>ENTRY_PORTAL</span>
+            </div>
+            <div class="text-[#3b4b37] p-3 mx-2 mb-2 flex items-center gap-3 font-['Space_Grotesk'] text-[0.7rem] uppercase hover:bg-[#131313] hover:text-[#00e639] transition-all cursor-pointer">
+                <span class="material-symbols-outlined">database</span>
+                <span>DATA_REGISTRY</span>
+            </div>
+        </div>
+        
+        <div class="p-4 border-t border-dashed border-[#3b4b37]">
+            <button class="w-full py-2 border border-[#00e639] text-[#00e639] font-['Space_Grotesk'] text-[0.7rem] uppercase hover:bg-[#00e639]/10 transition-colors mb-4">
+                [ DOWNLOAD_DECRYPT_KEY ]
+            </button>
+            <div class="flex flex-col gap-2 opacity-60">
+                <div class="flex items-center gap-2 font-['Space_Grotesk'] text-[0.6rem] uppercase text-[#3b4b37] cursor-pointer hover:text-[#ffabf3]">
+                    <span class="material-symbols-outlined text-sm">terminal</span>
+                    DEBUG_MODE
+                </div>
+                <div class="flex items-center gap-2 font-['Space_Grotesk'] text-[0.6rem] uppercase text-[#3b4b37] cursor-pointer hover:text-[#ffabf3]">
+                    <span class="material-symbols-outlined text-sm">enhanced_encryption</span>
+                    LOG_DECRYPT
+                </div>
+            </div>
+        </div>
+    </aside>
+    
+    <main class="md:ml-64 mt-16 p-6 min-h-[calc(100vh-6rem)] grid grid-cols-12 gap-6 pb-20">
+        
+        <div class="col-span-12 flex items-baseline gap-4 mb-2">
+            <span class="text-[0.65rem] font-bold text-[#3b4b37] uppercase tracking-tighter">SECURE_CHANNEL // NEO_NET</span>
+            <h1 class="text-4xl font-extrabold text-[#ebffe2] tracking-tighter uppercase">SECTOR_VISUAL_MAP</h1>
+            <div class="flex-1 h-px border-b border-dashed border-[#3b4b37]"></div>
+        </div>
+        
+        <div class="col-span-12 lg:col-span-8 bg-surface-container-lowest border border-outline-variant p-2 relative group overflow-hidden">
+            <div class="bracket-top-left"></div><div class="bracket-top-right"></div>
+            <div class="bracket-bottom-left"></div><div class="bracket-bottom-right"></div>
+            
+            <div class="relative w-full aspect-video bg-black overflow-hidden border border-outline-variant/30">
+                <img alt="Neo District Map" class="w-full h-full object-cover opacity-40 grayscale contrast-150" src="https://images.unsplash.com/photo-1545156521-77bd85671d30?auto=format&fit=crop&q=80&w=800"/>
+                
+                <div class="absolute inset-0 pointer-events-none">
+                    <div class="absolute w-full h-1 bg-[#00e639]/30 top-1/3 shadow-[0_0_15px_#00e639]"></div>
+                    
+                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-32 h-32 border-2 border-[#00fbfb] flex items-center justify-center animate-pulse">
+                        <div class="w-1 h-16 bg-[#00fbfb]"></div>
+                        <div class="h-1 w-16 bg-[#00fbfb] absolute"></div>
+                        <div class="absolute top-0 right-0 p-1 text-[10px] text-[#00fbfb] font-bold bg-black/80">TARGET_OBJ: UNION_HALL</div>
+                    </div>
+                    
+                    <div class="absolute top-4 left-4 p-3 bg-black/60 backdrop-blur-sm border-l-2 border-[#00e639]">
+                        <div class="text-[10px] text-[#00e639] uppercase font-bold mb-1">RADAR_INTEL</div>
+                        <div class="text-[8px] text-on-surface/70 space-y-1">
+                            <div>SIGNAL_STRENGTH: 100%</div>
+                            <div>ENCRYPTION: QUANTUM_READY</div>
+                            <div>GATE_STATUS: OPEN</div>
+                        </div>
+                    </div>
+                    
+                    <div class="absolute bottom-4 right-4 text-right">
+                        <div class="text-[3rem] font-black text-white/10 leading-none">SECTOR_07</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex justify-between items-center mt-3 px-2">
+                <div class="flex gap-4">
+                    <span class="text-[0.65rem] text-[#3b4b37] uppercase flex items-center gap-1"><span class="w-2 h-2 bg-[#00e639]"></span> BIO_SCAN</span>
+                    <span class="text-[0.65rem] text-[#3b4b37] uppercase flex items-center gap-1"><span class="w-2 h-2 bg-transparent border border-[#3b4b37]"></span> SONAR</span>
+                    <span class="text-[0.65rem] text-[#3b4b37] uppercase flex items-center gap-1"><span class="w-2 h-2 bg-[#ffabf3]"></span> RADIATION</span>
+                </div>
+                <div class="text-[0.65rem] text-[#00fbfb] uppercase font-mono">X: 8291.22 // Y: 118.0047</div>
+            </div>
+        </div>
+        
+        <div class="col-span-12 lg:col-span-4 space-y-6">
+            <div class="bg-surface-container p-6 relative">
+                <div class="text-[0.6rem] text-[#ffabf3] uppercase tracking-[0.2em] mb-2 font-bold">// SECTOR_COORDINATES</div>
+                <h2 class="text-2xl font-bold text-[#ebffe2] uppercase mb-4 tracking-tight">The Grand Cyber Hall</h2>
+                
+                <div class="space-y-4 mb-6">
+                    <div class="flex justify-between items-end border-b border-dotted border-outline-variant pb-2">
+                        <span class="text-[0.6rem] text-[#3b4b37] uppercase">GLOBAL_POSITION</span>
+                        <span class="text-sm font-medium text-[#00fbfb]">NEO_TOKYO, SECTOR_07</span>
+                    </div>
+                    <div class="flex justify-between items-end border-b border-dotted border-outline-variant pb-2">
+                        <span class="text-[0.6rem] text-[#3b4b37] uppercase">DEFENSE_PROTOCOL</span>
+                        <span class="text-sm font-medium text-[#00e639]">SHIELD_ACTIVE // SAFE</span>
+                    </div>
+                    <div class="flex justify-between items-end border-b border-dotted border-outline-variant pb-2">
+                        <span class="text-[0.6rem] text-[#3b4b37] uppercase">ENV_CONDITIONS</span>
+                        <span class="text-sm font-medium text-on-surface">OPTIMAL_RECEPTION</span>
+                    </div>
+                </div>
+                
+                <div class="bg-surface-container-lowest p-4 border border-outline-variant/30 mb-6">
+                    <div class="text-[0.6rem] text-[#3b4b37] uppercase mb-2">OPERATIONAL_BRIEF</div>
+                    <p class="text-xs leading-relaxed text-on-surface-variant font-medium italic">
+                        Gerbang sektor akan dibuka tepat saat pulse 18:00. Pastikan otentikasi biometrik (undangan) siap dipindai di pintu masuk utama hall.
+                    </p>
+                </div>
+                
+                <button onclick="window.open('https://maps.app.goo.gl/MGCc9Pvqs2V7nDzB7', '_blank')" class="w-full py-4 bg-primary-container text-on-primary font-black uppercase text-sm tracking-widest border border-dashed border-on-primary-container hover:bg-[#00e639] hover:text-black transition-all relative overflow-hidden group cursor-pointer">
+                    <span class="relative z-10">[ EXECUTE_GPS_UPLINK ]</span>
+                    <div class="absolute inset-0 bg-white translate-x-[-101%] group-hover:translate-x-0 transition-transform duration-300 opacity-20"></div>
+                </button>
+            </div>
+            
+            <div class="bg-surface-container-low p-4 border-l-2 border-[#00fbfb]">
+                <div class="flex justify-between items-center mb-3">
+                    <span class="text-[0.65rem] text-[#00fbfb] font-bold uppercase tracking-widest">LIVE_SIGNAL_LOG</span>
+                    <span class="w-2 h-2 bg-[#ffabf3] animate-ping"></span>
+                </div>
+                
+                <div class="space-y-2 overflow-y-auto max-h-48 pr-2">
+                    <div class="text-[0.6rem] font-mono grid grid-cols-[60px_1fr] gap-2">
+                        <span class="text-[#3b4b37]">16:03:12</span>
+                        <span class="text-on-surface/80">UPLINK_SYNC_INITIALIZED</span>
+                    </div>
+                    <div class="text-[0.6rem] font-mono grid grid-cols-[60px_1fr] gap-2">
+                        <span class="text-[#3b4b37]">16:03:15</span>
+                        <span class="text-[#00e639]">PATHFINDER_ACTIVE // ROUTING...</span>
+                    </div>
+                    <div class="text-[0.6rem] font-mono grid grid-cols-[60px_1fr] gap-2">
+                        <span class="text-[#3b4b37]">16:04:01</span>
+                        <span class="text-on-surface/80">LATENCY_STABLE_5MS</span>
+                    </div>
+                    <div class="text-[0.6rem] font-mono grid grid-cols-[60px_1fr] gap-2">
+                        <span class="text-[#3b4b37]">16:04:10</span>
+                        <span class="text-[#ffabf3]">ALERT: JOY_OVERLOAD_DETECTED</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-span-12 lg:col-span-3 bg-surface-container p-4">
+            <div class="flex justify-between items-start mb-6">
+                <span class="material-symbols-outlined text-[#00e639]">settings_input_component</span>
+                <span class="text-[10px] text-[#3b4b37] uppercase">SYNC_EFFICIENCY</span>
+            </div>
+            <div class="space-y-3">
+                <div class="h-2 w-full bg-surface-container-highest">
+                    <div class="h-full bg-[#00e639] w-[92%]"></div>
+                </div>
+                <div class="text-[0.65rem] uppercase text-[#3b4b37]">NEURAL_BANDWIDTH</div>
+            </div>
+        </div>
+        
+        <div class="col-span-12 lg:col-span-3 bg-surface-container p-4">
+            <div class="flex justify-between items-start mb-6">
+                <span class="material-symbols-outlined text-[#ffabf3]">sensors</span>
+                <span class="text-[10px] text-[#3b4b37] uppercase">SENSOR_ARRAY</span>
+            </div>
+            <div class="flex items-end gap-1 h-12">
+                <div class="w-2 h-4 bg-[#00e639]"></div>
+                <div class="w-2 h-10 bg-[#00e639]"></div>
+                <div class="w-2 h-12 bg-[#00fbfb]"></div>
+                <div class="w-2 h-8 bg-[#ffabf3]"></div>
+                <div class="w-2 h-4 bg-[#3b4b37]"></div>
+                <div class="w-2 h-12 bg-[#00e639]"></div>
+            </div>
+        </div>
+        
+        <div class="col-span-12 lg:col-span-6 bg-surface-container-lowest border border-outline-variant p-4 flex items-center gap-6">
+            <div class="w-16 h-16 border border-[#3b4b37] p-1 shrink-0 overflow-hidden">
+                <img alt="Server" class="w-full h-full object-cover grayscale brightness-75" src="https://images.unsplash.com/photo-1558494949-ef010cbdcc51?auto=format&fit=crop&q=80&w=200"/>
+            </div>
+            <div class="flex-1">
+                <div class="text-[0.65rem] text-[#00e639] font-bold uppercase mb-1">NODE_SERVER_ID: ALPHA_BOND</div>
+                <div class="text-xs text-on-surface-variant font-medium">ENCRYPTION: ACTIVATED // FREQUENCY: 440HZ</div>
+            </div>
+            <span class="material-symbols-outlined text-on-surface-variant">vpn_key</span>
+        </div>
+        
+    </main>
+    
+    <footer class="fixed bottom-0 left-0 w-full z-40 bg-[#0e0e0e] border-t border-dotted border-[#3b4b37] px-6 py-2 flex justify-between items-center opacity-60">
+        <div class="font-['Space_Grotesk'] text-[0.6rem] uppercase tracking-widest text-[#3b4b37]">
+            © 2026 CYBER_UNION_COORDINATES // SECTOR_07
+        </div>
+        <div class="flex gap-6">
+            <a class="font-['Space_Grotesk'] text-[0.6rem] uppercase tracking-widest text-[#3b4b37] hover:text-[#ffabf3]" href="#">SECURITY_LOG</a>
+            <a class="font-['Space_Grotesk'] text-[0.6rem] uppercase tracking-widest text-[#3b4b37] hover:text-[#ffabf3]" href="#">API_DOCUMENTATION</a>
+            <span class="font-['Space_Grotesk'] text-[0.6rem] uppercase tracking-widest text-[#00e639]">STABLE_CONNECTION</span>
+        </div>
+    </footer>
+    
+</body>
+</html>

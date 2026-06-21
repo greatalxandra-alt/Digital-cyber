@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>SEQUENCE_LOG // MISSION_CONTROL</title>
+    
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="protocol.js" defer></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    
+    <link href="protocol.css" rel="stylesheet" />
+    <link href="timeline.css" rel="stylesheet" />
+</head>
+
+<body class="font-body selection:bg-primary-container selection:text-on-primary bg-[#0a0a0a] text-white">
+    <div class="scanline-overlay"></div>
+    
+    <nav class="fixed top-0 left-0 w-full z-40 bg-[#0e0e0e]/80 backdrop-blur-md border-b border-dashed border-[#3b4b37] flex justify-between items-center px-6 py-4">
+        <div class="text-lg font-bold text-[#00e639] tracking-widest font-headline">NEURAL_LINK//SYNC_SEQUENCE</div>
+        
+        <div class="hidden md:flex items-center space-x-8">
+            <a class="nav-link" href="index.html">MAIN_CORE</a>
+            <a class="nav-link" href="coordinates.html">SECTOR_LOC</a>
+            <a class="nav-link-active" href="timeline.html">SEQUENCE_LOG</a>
+        </div>
+
+        <div class="flex items-center space-x-6">
+            <span class="version-label text-[10px]">OS_VER.2.0.26</span>
+            <button class="btn-primary" id="btn-confirm">
+                [ AUTHENTICATE_RSVP ]
+            </button>
+        </div>
+    </nav>
+    
+    <main class="pt-32 pb-20 px-6 max-w-7xl mx-auto">
+        <header class="mb-20">
+            <div class="flex items-baseline justify-between mb-2">
+                <h1 class="text-5xl md:text-7xl font-black tracking-tighter uppercase glitch-text-timeline text-[#ebffe2]" data-text="SEQUENCE_LOG">SEQUENCE_LOG</h1>
+                <span class="font-label text-xs tracking-widest text-[#00e639]">SECURE_TIMELINE // STABLE</span>
+            </div>
+            <div class="w-full border-b border-dashed border-[#3b4b37] h-0"></div>
+            <div class="mt-4 flex justify-between items-center text-[10px] tracking-[0.2em] text-[#3b4b37]">
+                <span>RELAY_STATION: 07 // NODE_ID: UNION_HALL</span>
+                <span class="text-[#00e639] flex items-center gap-2">
+                    <span class="w-2 h-2 bg-[#00e639] inline-block animate-pulse"></span>
+                    TIMELINE_ACTIVE
+                </span>
+            </div>
+        </header>
+        
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-0 relative">
+            <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-px border-l border-dashed border-[#3b4b37] transform -translate-x-1/2"></div>
+            
+            <div class="md:col-span-5 mb-16 md:mb-24">
+                <div class="bg-[#161b14] border border-dashed border-[#3b4b37] p-6 relative group">
+                    <div class="absolute -top-1 -left-1 w-4 h-4 border-t-2 border-l-2 border-[#00e639]"></div>
+                    <div class="absolute -bottom-1 -right-1 w-4 h-4 border-b-2 border-r-2 border-[#00e639]"></div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="font-label text-xs bg-[#00e639] text-black px-2 py-0.5">18:00</span>
+                        <span class="font-label text-[10px] tracking-widest text-[#3b4b37]">ID: INIT_ACCESS</span>
+                    </div>
+                    <h2 class="text-2xl font-bold tracking-tight text-[#00e639] mb-2 uppercase">HANDSHAKE_INIT</h2>
+                    <p class="text-sm text-gray-400 font-light mb-4 leading-relaxed">Kedatangan tamu dan verifikasi biometrik. Antarmuka utama dibuka untuk semua entitas yang terdaftar dalam protokol.</p>
+                    <div class="flex items-center justify-between pt-4 border-t border-dashed border-[#3b4b37]">
+                        <span class="text-[10px] text-[#3b4b37] font-label uppercase">Status: PENDING_HANDSHAKE</span>
+                        <span class="material-symbols-outlined text-[#00e639] text-sm">login</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex md:col-span-2 justify-center items-center mb-16 md:mb-24">
+                <div class="w-4 h-4 bg-[#00e639] border-4 border-black rotate-45 z-10 mx-auto"></div>
+            </div>
+            <div class="md:col-span-5 hidden md:block"></div>
+            
+            <div class="md:col-span-5 hidden md:block"></div>
+            <div class="hidden md:flex md:col-span-2 justify-center items-center mb-16 md:mb-24">
+                <div class="w-4 h-4 bg-[#00fbfb] border-4 border-black rotate-45 z-10 mx-auto"></div>
+            </div>
+            
+            <div class="md:col-span-5 mb-16 md:mb-24">
+                <div class="bg-[#141b1b] border border-dashed border-[#3b4b37] p-6 relative">
+                    <div class="absolute -top-1 -left-1 w-4 h-4 border-t-2 border-l-2 border-[#00fbfb]"></div>
+                    <div class="absolute -bottom-1 -right-1 w-4 h-4 border-b-2 border-r-2 border-[#00fbfb]"></div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="font-label text-xs bg-[#00fbfb] text-black px-2 py-0.5">19:00</span>
+                        <span class="font-label text-[10px] tracking-widest text-[#3b4b37]">ID: CORE_MERGE</span>
+                    </div>
+                    <h2 class="text-2xl font-bold tracking-tight text-[#00fbfb] mb-2 uppercase">THE_UNION_PROTOCOL</h2>
+                    <p class="text-sm text-gray-400 font-light mb-4 leading-relaxed">Protokol pengikatan inti. Dua entitas logis melebur menjadi satu domain administratif tunggal melalui seremoni janji.</p>
+                    <div class="flex items-center justify-between pt-4 border-t border-dashed border-[#3b4b37]">
+                        <span class="text-[10px] text-[#3b4b37] font-label uppercase">Encryption: STABLE_BOND</span>
+                        <span class="material-symbols-outlined text-[#00fbfb] text-sm">hub</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="md:col-span-5 mb-16 md:mb-24">
+                <div class="bg-[#1b161b] border border-dashed border-[#3b4b37] p-6 relative">
+                    <div class="absolute -top-1 -left-1 w-4 h-4 border-t-2 border-l-2 border-[#ffabf3]"></div>
+                    <div class="absolute -bottom-1 -right-1 w-4 h-4 border-b-2 border-r-2 border-[#ffabf3]"></div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="font-label text-xs bg-[#ffabf3] text-black px-2 py-0.5">20:30</span>
+                        <span class="font-label text-[10px] tracking-widest text-[#3b4b37]">ID: RESOURCE_ALLOC</span>
+                    </div>
+                    <h2 class="text-2xl font-bold tracking-tight text-[#ffabf3] mb-2 uppercase">DATA_FEAST</h2>
+                    <p class="text-sm text-gray-400 font-light mb-4 leading-relaxed">Sesi konsumsi nutrisi. Alokasi kalori yang dioptimalkan untuk seluruh node yang

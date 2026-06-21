@@ -1,0 +1,28 @@
+
+.glitch-text-timeline {
+    position: relative;
+    display: inline-block;
+}
+
+.glitch-text-timeline::before,
+.glitch-text-timeline::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.8;
+}
+
+.glitch-text-timeline::before {
+    color: #ffabf3;
+    z-index: -1;
+    transform: translate(-2px, 0);
+}
+
+.glitch-text-timeline::after {
+    color: #00fbfb;
+    z-index: -2;
+    transform: translate(2px, 0);
+}
